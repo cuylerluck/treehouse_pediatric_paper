@@ -11,6 +11,6 @@ Happy coding!
 
 With questions, please email:
 
-Code author -- Cuyler Luck, cuyler.luck@ucsf.edu
+Code author -- Cuyler Luck, cuyler@stanford.edu
 
 Corresponding author -- Marina Sirota PhD, marina.sirota@ucsf.edu
